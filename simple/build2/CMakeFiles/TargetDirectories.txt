@@ -1,0 +1,3 @@
+/home/luu/hello_cmake/simple/build2/CMakeFiles/hello.dir
+/home/luu/hello_cmake/simple/build2/CMakeFiles/edit_cache.dir
+/home/luu/hello_cmake/simple/build2/CMakeFiles/rebuild_cache.dir
